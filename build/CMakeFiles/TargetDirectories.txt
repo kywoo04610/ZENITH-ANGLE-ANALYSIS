@@ -1,0 +1,3 @@
+/home/kywoo04610/Zenith_angle/build/CMakeFiles/muon_flux_analysis.dir
+/home/kywoo04610/Zenith_angle/build/CMakeFiles/edit_cache.dir
+/home/kywoo04610/Zenith_angle/build/CMakeFiles/rebuild_cache.dir
